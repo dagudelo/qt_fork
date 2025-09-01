@@ -12,8 +12,8 @@
 #define SCREEN_WIDTH         128
 #define SCREEN_WIDTH         128
 
-#define WIFI_SSID            "Your-ssid"
-#define WIFI_PASSWORLD       "Your-password"
+#define WIFI_SSID            "Agudelo Bonilla Mesh"
+#define WIFI_PASSWORLD       "V1CT0R1446U5T1N"
 
 #define NTP_SERVER1          "pool.ntp.org"
 #define NTP_SERVER2          "time.nist.gov"
